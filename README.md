@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This pack has moved to [Business OS](https://github.com/Enterprise-DNA-OS/business-os).** The latest version lives at [packs/conversation-review](https://github.com/Enterprise-DNA-OS/business-os/tree/main/packs/conversation-review), next to 14 other industries. Start it with `npx github:Enterprise-DNA-OS/business-os new conversation-review`. This repo is archived.
+
 # Conversation Review for Claude Code
 
 Turn exported conversations into promises you can trace, call reviews you can check and coaching notes you can own. Your transcripts and follow-through in a private database. MIT licensed. Built by Enterprise DNA.
